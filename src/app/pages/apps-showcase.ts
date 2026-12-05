@@ -123,7 +123,7 @@ export class AppsShowcase {
       color: '#F43F5E',
     },
     {
-      name: 'Node Pulse',
+      name: 'Spread Pulse',
       tag: 'Live on npm · developer tool',
       line: 'Add one line to a Node.js API and see what is slow, why, and the code to fix it — in simple English.',
       points: [

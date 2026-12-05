@@ -91,7 +91,7 @@ export class OwnedProjects {
       barStyle: 'linear-gradient(90deg,#0D9488,#5EEAD4,#F43F5E)',
     },
     {
-      name: 'Node Pulse',
+      name: 'Spread Pulse',
       status: 'Live on npm · developer tool',
       description:
         'A zero-dependency npm package for Node.js APIs. One line of code shows code vs database time for every request, catches event-loop blocking, memory leaks and security mistakes, and explains each problem in simple English with a code fix. Runs fully on your own server.',

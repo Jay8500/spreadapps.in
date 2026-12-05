@@ -30,7 +30,7 @@ import { RouterLink } from '@angular/router';
           <li>🛠️ <a href="https://tools.spreadapps.in/?utm_source=spreadapps.in" target="_blank" rel="noopener">Spread Apps Tools</a> — 70+ free tools, offline PWA with notifications</li>
           <li>♟️ Chess, Tic-Tac-Toe and Rock Paper Scissors with real-time online play</li>
           <li>⚙️ <a href="https://engine.spreadapps.in/" target="_blank" rel="noopener">Spread Engine</a> — open npm starter, <code>create-spread-app</code></li>
-          <li>💓 <a href="https://pulse.spreadapps.in/" target="_blank" rel="noopener">Node Pulse</a> — npm package that finds why a Node.js API is slow</li>
+          <li>💓 <a href="https://pulse.spreadapps.in/" target="_blank" rel="noopener">Spread Pulse</a> — npm package that finds why a Node.js API is slow</li>
           <li>▶️ <a href="https://www.youtube.com/@SpreadApps" target="_blank" rel="noopener">YouTube @SpreadApps</a> — one-minute tool walkthroughs</li>
         </ul>
         <p class="author-links"><a routerLink="/">Portfolio</a> · <a href="https://linkedin.com/in/jaya-krishna-lakkoju" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/Jay8500" target="_blank" rel="noopener">GitHub</a></p>
