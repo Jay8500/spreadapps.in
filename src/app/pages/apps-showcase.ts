@@ -123,6 +123,20 @@ export class AppsShowcase {
       color: '#F43F5E',
     },
     {
+      name: 'Node Pulse',
+      tag: 'Live on npm · developer tool',
+      line: 'Add one line to a Node.js API and see what is slow, why, and the code to fix it — in simple English.',
+      points: [
+        'Shows your code time vs database time for every request',
+        'Catches a frozen server, memory leaks and security mistakes',
+        'Zero dependencies, runs on your own server — no cloud',
+      ],
+      shot: 'node-pulse/1.jpg',
+      url: 'https://pulse.spreadapps.in/?utm_source=spreadapps.in',
+      cta: 'See Pulse',
+      color: '#14B8A6',
+    },
+    {
       name: 'OTT Money Saver',
       tag: 'Client project · mobile app',
       line: 'A subscription tracker built for a client, so families know what they pay for streaming apps and when.',
