@@ -138,7 +138,7 @@ export class AppsShowcase {
     },
     {
       name: 'Pay Guard',
-      tag: 'New · developer tool',
+      tag: 'Live on npm · developer tool',
       line: 'See why your Razorpay, Cashfree, PhonePe and Stripe payment webhooks fail or slow down — in simple English.',
       points: [
         'Checks every signature and blocks duplicate payments',

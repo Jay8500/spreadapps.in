@@ -93,7 +93,7 @@ export class OwnedProjects {
     },
     {
       name: 'Pay Guard',
-      status: 'New · developer tool',
+      status: 'Live on npm · developer tool',
       description:
         'A zero-dependency npm package for payment webhooks from Razorpay, Cashfree, PhonePe and Stripe. It checks every signature, blocks duplicate payments so no customer is credited twice, times your handler and explains each failure in simple English — with a dashboard to see and replay events. Runs on your own server; no payment data leaves it.',
       path: 'pay.spreadapps.in',
