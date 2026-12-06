@@ -29,7 +29,7 @@ export class Experience {
       role: 'Independent Developer, Spread Apps',
       description:
         'Independent, self-directed projects and freelance client work, built and deployed end to end — from database design to production.',
-      tags: ['Circles', 'Spread Apps Tools', 'Spread Pulse', 'Pay Guard', 'OTT money saver'],
+      tags: ['Circles', 'Spread Apps Tools', 'Spread Pulse', 'Pay Guard', 'Spread Studio', 'OTT money saver'],
       open: false,
     },
   ];

@@ -178,6 +178,21 @@ export class AppsShowcase {
       color: '#0D9488',
     },
     {
+      name: 'Spread Studio',
+      logo: 'brand/studio-logo.svg',
+      tag: 'Free web app · for everyone',
+      line: 'Make Shorts and Reels, record your screen and make pretty screenshots — right in the browser, nothing uploaded.',
+      points: [
+        'Videos + photos into a Short with title, captions, logo and music',
+        'Screen recording with your voice, then one click to a Short',
+        'Screenshots with backgrounds, arrows, boxes and blur',
+      ],
+      shot: 'spread-studio/1.jpg',
+      url: 'https://studio.spreadapps.in/?utm_source=spreadapps.in',
+      cta: 'Open Spread Studio',
+      color: '#2DD4BF',
+    },
+    {
       name: 'OTT Money Saver',
       tag: 'Client project · mobile app',
       line: 'A subscription tracker built for a client, so families know what they pay for streaming apps and when.',
@@ -207,6 +222,7 @@ export class AppsShowcase {
     'Spread Engine': 'Angular app starter',
     'Spread Pulse': 'Node.js speed check',
     'Pay Guard': 'Payment webhook check',
+    'Spread Studio': 'Shorts + screenshots',
   };
   protected readonly dock = this.apps
     .filter((a) => a.logo && a.url && !a.noDock)

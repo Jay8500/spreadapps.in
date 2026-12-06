@@ -101,6 +101,17 @@ export class OwnedProjects {
       screenshotFolder: 'pay-guard',
       screenshotCount: 2,
     },
+    {
+      name: 'Spread Studio',
+      status: 'Free web app · for everyone',
+      description:
+        'Make YouTube Shorts and Reels from videos and photos, record your screen, and turn plain screenshots into pretty pictures with arrows, boxes and blur. Everything runs inside the browser — nothing is uploaded — and it works offline as an installable app.',
+      path: 'studio.spreadapps.in',
+      codeUrl: 'https://github.com/Jay8500/spread-studio',
+      barStyle: 'linear-gradient(90deg,#0D9488,#2DD4BF,#F43F5E)',
+      screenshotFolder: 'spread-studio',
+      screenshotCount: 2,
+    },
   ];
 
   protected readonly projects = this.all.filter((p) => !p.hidden);

@@ -31,6 +31,7 @@ export class Ecosystem {
     { name: 'Engine', status: 'Live on npm', barStyle: 'linear-gradient(90deg,#0D9488,#5EEAD4,#F43F5E)' },
     { name: 'Pulse', status: 'Live on npm', barStyle: 'linear-gradient(90deg,#0D9488,#14B8A6,#F43F5E)' },
     { name: 'Pay Guard', status: 'Live on npm', barStyle: 'linear-gradient(90deg,#0D9488,#14B8A6,#0F172A)' },
+    { name: 'Studio', status: 'Free web app', barStyle: 'linear-gradient(90deg,#0D9488,#2DD4BF,#F43F5E)' },
   ];
 
   protected readonly children = this.all.filter((c) => !c.hidden);
