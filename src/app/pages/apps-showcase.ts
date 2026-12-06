@@ -9,6 +9,10 @@ interface App {
   url?: string;
   cta?: string;
   color: string;
+  /** Product logo (public/brand). Apps with a logo + url also appear in the quick "jump" row at the top. */
+  logo?: string;
+  /** Leave out of the quick row (e.g. paused apps). */
+  noDock?: boolean;
 }
 
 /**
@@ -23,6 +27,14 @@ interface App {
         <p class="as-kick">Spread Apps™ · made in Hyderabad</p>
         <h1>Useful apps for everyday India — free, fast and private.</h1>
         <p class="as-lead">We build web and mobile apps that solve small daily problems well: exam photos, PDFs, prices, money maths, games to play with friends, and tools for developers. Everything runs in your browser where possible, so your files never leave your phone.</p>
+        <nav class="as-dock" aria-label="Open a Spread Apps product">
+          @for (a of dock; track a.name) {
+            <a [href]="a.url" target="_blank" rel="noopener" [style.--c]="a.color">
+              <img [src]="a.logo" alt="" width="36" height="36" />
+              <span><b>{{ a.name }}</b><small>{{ a.short }}</small></span>
+            </a>
+          }
+        </nav>
         <div class="as-stats">
           @for (s of stats; track s.k) { <div><b>{{ s.v }}</b><span>{{ s.k }}</span></div> }
         </div>
@@ -33,7 +45,7 @@ interface App {
               @if (a.shot) { <img [src]="a.shot" [alt]="a.name + ' screenshot'" width="180" height="380" loading="lazy" /> }
               <div class="as-body">
                 <p class="as-tag">{{ a.tag }}</p>
-                <h2>{{ a.name }}</h2>
+                <h2>@if (a.logo) { <img class="as-logo" [src]="a.logo" alt="" width="28" height="28" /> }{{ a.name }}</h2>
                 <p>{{ a.line }}</p>
                 <ul>@for (p of a.points; track $index) { <li>{{ p }}</li> }</ul>
                 @if (a.url) { <a class="as-cta" [href]="a.url" target="_blank" rel="noopener">{{ a.cta ?? 'Open' }} ↗</a> }
@@ -51,6 +63,15 @@ interface App {
     .as-kick { font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #0D9488; margin-bottom: 8px; }
     h1 { font-size: clamp(28px, 5vw, 46px); max-width: 820px; margin-bottom: 12px; }
     .as-lead { max-width: 760px; font-size: 17px; color: #475569; }
+    .as-dock { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 4px; }
+    .as-dock a { display: flex; align-items: center; gap: 10px; padding: 8px 14px 8px 8px; border-radius: 16px; background: #fff; border: 1px solid #E2E8F0; text-decoration: none; color: #0F172A; box-shadow: 0 6px 18px -14px rgb(15 23 42 / .5); transition: transform .15s, border-color .15s; }
+    .as-dock a:hover { transform: translateY(-2px); border-color: var(--c); }
+    .as-dock img { width: 36px; height: 36px; border-radius: 10px; flex-shrink: 0; }
+    .as-dock b { display: block; font-size: 14px; line-height: 1.2; }
+    .as-dock small { display: block; font-size: 12px; color: #64748B; }
+    @media (max-width: 560px) { .as-dock { display: grid; grid-template-columns: 1fr 1fr; } .as-dock a { padding-right: 8px; } }
+    @media (prefers-reduced-motion: reduce) { .as-dock a { transition: none; } .as-dock a:hover { transform: none; } }
+    .as-body h2 .as-logo { display: inline-block; width: 28px; height: 28px; border-radius: 8px; vertical-align: -6px; margin-right: 8px; border: 0; }
     .as-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 22px 0 26px; max-width: 760px; }
     .as-stats div { background: #fff; border: 1px solid #CCFBF1; border-radius: 14px; padding: 10px; text-align: center; }
     .as-stats b { display: block; font: 800 22px 'Plus Jakarta Sans', sans-serif; color: #0D9488; }
@@ -81,6 +102,7 @@ export class AppsShowcase {
   protected readonly apps: App[] = [
     {
       name: 'Spread Apps Tools',
+      logo: 'brand/tools-logo.svg',
       tag: 'Live · free web app',
       line: '70+ free tools for India in one place — installable like an app and usable offline.',
       points: [
@@ -105,6 +127,8 @@ export class AppsShowcase {
     },
     {
       name: 'Circles',
+      logo: 'brand/circles-logo.svg',
+      noDock: true, // paused (Supabase) — add to the quick row again when it is back
       tag: 'Own product · mobile app',
       line: 'Project management for freelancers and small teams — every project, one circle.',
       points: ['Projects, tasks and team comments in one place', 'Push notifications, camera and QR scanning', 'Built with Ionic, Capacitor and Supabase'],
@@ -115,6 +139,7 @@ export class AppsShowcase {
     },
     {
       name: 'Spread Engine',
+      logo: 'brand/engine-logo.svg',
       tag: 'Live on npm · developer tool',
       line: 'One command — npm create spread-app — gives a ready Angular app with Tailwind and a deploy setup.',
       points: ['Zero-dependency CLI that works on Windows, macOS and Linux', 'Presets for common app types and your brand colours', 'Free and open; Pro kits planned'],
@@ -124,6 +149,7 @@ export class AppsShowcase {
     },
     {
       name: 'Spread Pulse',
+      logo: 'brand/pulse-logo.svg',
       tag: 'Live on npm · developer tool',
       line: 'Add one line to a Node.js API and see what is slow, why, and the code to fix it — in simple English.',
       points: [
@@ -138,6 +164,7 @@ export class AppsShowcase {
     },
     {
       name: 'Pay Guard',
+      logo: 'brand/pay-logo.svg',
       tag: 'Live on npm · developer tool',
       line: 'See why your Razorpay, Cashfree, PhonePe and Stripe payment webhooks fail or slow down — in simple English.',
       points: [
@@ -173,4 +200,15 @@ export class AppsShowcase {
       color: '#22C55E',
     },
   ];
+
+  /** One-line labels for the quick row under the headline. */
+  private readonly short: Record<string, string> = {
+    'Spread Apps Tools': '70+ free tools',
+    'Spread Engine': 'Angular app starter',
+    'Spread Pulse': 'Node.js speed check',
+    'Pay Guard': 'Payment webhook check',
+  };
+  protected readonly dock = this.apps
+    .filter((a) => a.logo && a.url && !a.noDock)
+    .map((a) => ({ ...a, short: this.short[a.name] ?? a.tag }));
 }
