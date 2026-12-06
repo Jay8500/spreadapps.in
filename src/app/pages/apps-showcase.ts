@@ -137,6 +137,20 @@ export class AppsShowcase {
       color: '#14B8A6',
     },
     {
+      name: 'Pay Guard',
+      tag: 'New · developer tool',
+      line: 'See why your Razorpay, Cashfree, PhonePe and Stripe payment webhooks fail or slow down — in simple English.',
+      points: [
+        'Checks every signature and blocks duplicate payments',
+        'Dashboard to see each event and replay a failed one',
+        'Zero dependencies, runs on your own server — no payment data leaves it',
+      ],
+      shot: 'pay-guard/1.jpg',
+      url: 'https://pay.spreadapps.in/?utm_source=spreadapps.in',
+      cta: 'See Pay Guard',
+      color: '#0D9488',
+    },
+    {
       name: 'OTT Money Saver',
       tag: 'Client project · mobile app',
       line: 'A subscription tracker built for a client, so families know what they pay for streaming apps and when.',
