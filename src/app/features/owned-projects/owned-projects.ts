@@ -72,12 +72,11 @@ export class OwnedProjects {
     },
     {
       name: 'Spread Engine',
-      status: 'Coming soon · developer tool',
+      status: 'Live on npm · developer tool',
       description:
-        'Your next Angular app, ready in 10 minutes — one command sets up Tailwind, Supabase login & database, Resend emails, PWA and Netlify deploy. Free core, Pro kit for payments, admin and multi-tenant. Made with ❤️ for India.',
+        'Your next Angular app, ready in 10 minutes — one command sets up Tailwind, Supabase login & database, Resend emails, PWA and Netlify deploy. Run npm create spread-app and answer a few simple questions. Free and open source; Pro kits for payments, admin and multi-tenant are planned. Made with ❤️ for India.',
       path: 'engine.spreadapps.in',
-      codeUrl: 'https://engine.spreadapps.in',
-      linkLabel: 'Join waitlist',
+      codeUrl: 'https://github.com/Jay8500/spread-engine',
       barStyle: 'linear-gradient(90deg,#0D9488,#5EEAD4,#F43F5E)',
     },
     {
