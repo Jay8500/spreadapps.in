@@ -94,7 +94,7 @@ interface App {
 })
 export class AppsShowcase {
   protected readonly stats = [
-    { v: '70+', k: 'free tools' },
+    { v: '75+', k: 'free tools' },
     { v: '16', k: 'how-to guides' },
     { v: '55+', k: 'YouTube shorts' },
     { v: '7', k: 'Indian languages' },
@@ -104,7 +104,7 @@ export class AppsShowcase {
       name: 'Spread Apps Tools',
       logo: 'brand/tools-logo.svg',
       tag: 'Live · free web app',
-      line: '70+ free tools for India in one place — installable like an app and usable offline.',
+      line: '75+ free tools for India in one place — installable like an app and usable offline.',
       points: [
         'Exam photo & signature resizer with presets for SSC, UPSC, IBPS, TSPSC, APPSC and more',
         'PDF merge, split, compress · EMI, salary, tax, PF and gold calculators',
@@ -194,22 +194,22 @@ export class AppsShowcase {
     },
     {
       name: 'OTT Money Saver',
-      tag: 'Client project · mobile app',
-      line: 'A subscription tracker built for a client, so families know what they pay for streaming apps and when.',
-      points: ['Ionic + Capacitor Android app with push reminders', 'Fast, offline-friendly lists of plans and renewals'],
+      tag: 'Client project · Android app',
+      line: 'An Android marketplace built for a client: people share OTT subscription seats — buyers pick an app and plan, pay from an in-app wallet, chat with the seller and get reminders before access expires; an admin approves payments and withdrawals.',
+      points: ['Ionic + Angular + Capacitor Android app, Supabase backend', 'Wallet with admin-approved top-ups and withdrawals, seller chat, expiry reminders'],
       shot: 'ott-money-saver/1.jpg',
       color: '#F59E0B',
     },
     {
       name: 'AI Data Assistant',
-      tag: 'Client project · AI',
+      tag: 'Client project · AI · private, no public demo',
       line: 'Ask a business database questions in plain English — even casual Hinglish — and get the answer with an explanation.',
       points: ['Google Gemini turns a question into one safe SQL query', 'Reads the real schema, so it never invents tables', 'Queries are shown first and run only when you choose'],
       color: '#0EA5E9',
     },
     {
       name: 'Accounts Manager',
-      tag: 'PWA · small business',
+      tag: 'PWA · small business · private, no public demo',
       line: 'A simple app for subscription resellers to track customers, plans and payments — their own Google Sheet is the database.',
       points: ['No server to run: data stays in the seller’s Google account', 'Installable PWA that works on any phone'],
       color: '#22C55E',
@@ -218,7 +218,7 @@ export class AppsShowcase {
 
   /** One-line labels for the quick row under the headline. */
   private readonly short: Record<string, string> = {
-    'Spread Apps Tools': '70+ free tools',
+    'Spread Apps Tools': '75+ free tools',
     'Spread Engine': 'Angular app starter',
     'Spread Pulse': 'Node.js speed check',
     'Pay Guard': 'Payment webhook check',

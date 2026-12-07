@@ -27,7 +27,7 @@ import { RouterLink } from '@angular/router';
         <h2 id="author-h">Lakkoju Jaya Krishna</h2>
         <p>Full stack engineer from Hyderabad with 7 years of building Angular, Node.js and PostgreSQL products — including a hospital quality platform used for NABH accreditation. Under <b>Spread Apps™</b> he builds free, private tools for everyday India and writes these guides from the questions people ask while using them.</p>
         <ul class="author-built">
-          <li>🛠️ <a href="https://tools.spreadapps.in/?utm_source=spreadapps.in" target="_blank" rel="noopener">Spread Apps Tools</a> — 70+ free tools, offline PWA with notifications</li>
+          <li>🛠️ <a href="https://tools.spreadapps.in/?utm_source=spreadapps.in" target="_blank" rel="noopener">Spread Apps Tools</a> — 75+ free tools, offline PWA with notifications</li>
           <li>♟️ Chess, Tic-Tac-Toe and Rock Paper Scissors with real-time online play</li>
           <li>⚙️ <a href="https://engine.spreadapps.in/" target="_blank" rel="noopener">Spread Engine</a> — open npm starter, <code>create-spread-app</code></li>
           <li>💓 <a href="https://pulse.spreadapps.in/" target="_blank" rel="noopener">Spread Pulse</a> — npm package that finds why a Node.js API is slow</li>

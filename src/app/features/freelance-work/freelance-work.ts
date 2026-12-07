@@ -24,7 +24,7 @@ export class FreelanceWork {
       name: 'OTT Money Saver',
       status: 'Client project · not a Spread Apps product',
       description:
-        'Ionic + Firebase subscription tracker built for a client — performance-optimized OTT screen-sharing and wallet system.',
+        'An Android marketplace built for a client: people share OTT subscription seats — buyers pick an app and plan, pay from an in-app wallet, chat with the seller and get reminders before access expires; an admin approves payments and withdrawals. Built with Ionic, Angular, Capacitor and Supabase.',
       path: 'github.com/Jay8500/ottms',
       codeUrl: 'https://github.com/Jay8500/ottms',
       barStyle: 'linear-gradient(90deg,#F6C443,#1E5AA8)',

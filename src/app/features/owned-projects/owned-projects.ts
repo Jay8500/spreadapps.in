@@ -63,7 +63,7 @@ export class OwnedProjects {
       name: 'Spread Apps Tools',
       status: 'Live · free tools for India',
       description:
-        '95+ free tools for Telangana & AP — exam photo resizer, money calculators, PDF tools, metro fare, fuel prices with daily auto-update, holidays, recharge & OTT prices. Installable, works offline, files never leave the phone.',
+        '75+ free tools for Telangana & AP — exam photo resizer, money calculators, PDF tools, metro fare, fuel prices with daily auto-update, holidays, recharge & OTT prices. Installable, works offline, files never leave the phone.',
       path: 'tools.spreadapps.in',
       codeUrl: 'https://github.com/Jay8500/online-tools',
       barStyle: 'linear-gradient(90deg,#0D9488,#14B8A6,#5EEAD4)',
