@@ -135,14 +135,13 @@ export class AppsShowcase {
     {
       name: 'Circles',
       logo: 'brand/circles-logo.svg',
-      noDock: true, // paused (Supabase) — add to the quick row again when it is back
-      tag: 'Own product · Android app · in private testing',
+      tag: 'Own product · web app + Android test app',
       line: 'Project management for freelancers and small teams — every project, one circle.',
       points: ['Projects, tasks and team comments in one place', 'Push notifications, camera and QR scanning', 'Built with Ionic, Capacitor and Supabase'],
       shot: 'circles/1.jpg',
       url: 'https://circles.spreadapps.in/?utm_source=spreadapps.in',
-      cta: 'See Circles',
-      extra: { label: 'Request access', href: 'https://wa.me/918500913198?text=Hi%2C%20I%20would%20like%20early%20access%20to%20the%20Circles%20app.' },
+      cta: 'Open Circles',
+      extra: { label: 'Android test app (APK)', href: 'https://dnljgkwekdlrmdzvazkn.supabase.co/storage/v1/object/public/circles-downloads/circles-test.apk' },
       color: '#7C6FF5',
     },
     {

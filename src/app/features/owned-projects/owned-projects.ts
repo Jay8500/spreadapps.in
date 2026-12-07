@@ -28,12 +28,12 @@ export class OwnedProjects {
   private readonly all: Project[] = [
     {
       name: 'Circles',
-      status: 'Android app · in private testing',
-      description: 'Project management mobile app — every project, one circle.',
+      status: 'Web app live · Android test app',
+      description: 'Project management app for small teams — every project, one circle.',
       path: 'circles.spreadapps.in',
       codeUrl: 'https://github.com/Jay8500/circles',
       barStyle: 'linear-gradient(90deg,#7C6FF5,#F0A8DC,#F2896B,#22B8A0)',
-      extra: { label: 'Request access', href: 'https://wa.me/918500913198?text=Hi%2C%20I%20would%20like%20early%20access%20to%20the%20Circles%20app.' },
+      extra: { label: 'Android test app (APK)', href: 'https://dnljgkwekdlrmdzvazkn.supabase.co/storage/v1/object/public/circles-downloads/circles-test.apk' },
       screenshotFolder: 'circles',
       screenshotCount: 9,
     },
