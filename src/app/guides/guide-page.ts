@@ -14,7 +14,7 @@ import { SiteFrame } from './site-frame';
         <article class="art">
           <nav class="crumbs" aria-label="Breadcrumb"><a routerLink="/">Home</a> › <a routerLink="/guides">Guides</a></nav>
           <h1>{{ g.emoji }} {{ g.title }}</h1>
-          <p class="by">By <a routerLink="/">Lakkoju Jaya Krishna</a> · Updated {{ date(g.updated) }} · {{ g.minutes }} min read</p>
+          <p class="by">By <a routerLink="/">Jaya Krishna Lakkoju</a> · Updated {{ date(g.updated) }} · {{ g.minutes }} min read</p>
           <p class="lead">{{ g.intro }}</p>
           <a class="tool-cta" [href]="g.tool.url + '?utm_source=spreadapps.in&utm_medium=guide'" target="_blank" rel="noopener">🛠️ Free tool: {{ g.tool.name }} ↗</a>
 
@@ -62,7 +62,7 @@ export class GuidePage {
       jsonLd: {
         '@context': 'https://schema.org',
         '@graph': [
-          { '@type': 'Article', headline: g.title, description: g.description, dateModified: g.updated, author: { '@type': 'Person', name: 'Lakkoju Jaya Krishna', url: 'https://spreadapps.in/' }, publisher: { '@type': 'Organization', name: 'Spread Apps', url: 'https://spreadapps.in/' } },
+          { '@type': 'Article', headline: g.title, description: g.description, dateModified: g.updated, author: { '@type': 'Person', name: 'Jaya Krishna Lakkoju', url: 'https://spreadapps.in/' }, publisher: { '@type': 'Organization', name: 'Spread Apps', url: 'https://spreadapps.in/' } },
           { '@type': 'FAQPage', mainEntity: g.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
         ],
       },

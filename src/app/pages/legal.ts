@@ -13,7 +13,7 @@ const UPDATED = '26 November 2026';
       <article class="art">
         <h1>Privacy policy</h1>
         <p class="by">Last updated: {{ updated }}</p>
-        <p class="lead">spreadapps.in is run by Lakkoju Jaya Krishna (Spread Apps™), Secunderabad, Telangana, India. This page explains what this website collects and why. The free tools at tools.spreadapps.in have their own privacy page.</p>
+        <p class="lead">spreadapps.in is run by Jaya Krishna Lakkoju (Spread Apps™), Secunderabad, Telangana, India. This page explains what this website collects and why. The free tools at tools.spreadapps.in have their own privacy page.</p>
 
         <h2>What we collect</h2>
         <ul>

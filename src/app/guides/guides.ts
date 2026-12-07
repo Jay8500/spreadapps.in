@@ -1,6 +1,6 @@
 /**
  * Plain-English guides on spreadapps.in — each one explains an everyday task fully and links to the free
- * Spread Apps tool that does it. Written by Lakkoju Jaya Krishna; facts checked on the date in `updated`.
+ * Spread Apps tool that does it. Written by Jaya Krishna Lakkoju; facts checked on the date in `updated`.
  */
 export interface GuideSection {
   h: string;

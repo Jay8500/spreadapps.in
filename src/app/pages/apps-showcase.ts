@@ -58,7 +58,7 @@ interface App {
             </article>
           }
         </div>
-        <p class="as-more">Built by Lakkoju Jaya Krishna — <a href="#portfolio">see the portfolio below ↓</a></p>
+        <p class="as-more">Built by Jaya Krishna Lakkoju — <a href="#portfolio">see the portfolio below ↓</a></p>
       </div>
     </section>
   `,
