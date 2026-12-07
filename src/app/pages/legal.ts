@@ -29,7 +29,7 @@ const UPDATED = '26 November 2026';
         <p>This site is meant for a general audience and does not knowingly collect personal information from children.</p>
 
         <h2>Your rights</h2>
-        <p>You can ask us to see, correct or delete any message you sent us. Write to <a href="mailto:jay.lakkoju@gmail.com">jay.lakkoju&#64;gmail.com</a>; we reply within 7 days. This policy follows India’s Digital Personal Data Protection Act, 2023.</p>
+        <p>You can ask us to see, correct or delete any message you sent us. Write to us through the <a href="https://tools.spreadapps.in/contact">Spread Apps contact form</a> or on WhatsApp from the button at the bottom of this site; we reply within 7 days. This policy follows India’s Digital Personal Data Protection Act, 2023.</p>
 
         <h2>Changes</h2>
         <p>If this policy changes, the date at the top changes too. See also our <a routerLink="/terms">terms of use</a>.</p>
