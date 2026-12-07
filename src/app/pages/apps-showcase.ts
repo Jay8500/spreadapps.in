@@ -17,7 +17,7 @@ interface App {
 
 /**
  * Top of spreadapps.in: the apps Spread Apps has built, shown first and big. The personal portfolio follows below.
- * (AI-Lab and the hospital SaaS stay hidden while their owner is employed.)
+ * (The hospital SaaS stays hidden; AI-Lab is shown in Owned projects.)
  */
 @Component({
   selector: 'app-apps-showcase',
