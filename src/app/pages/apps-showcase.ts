@@ -135,9 +135,9 @@ export class AppsShowcase {
     {
       name: 'Circles',
       logo: 'brand/circles-logo.svg',
-      tag: 'Own product · web app + Android test app',
-      line: 'Project management for freelancers and small teams — every project, one circle.',
-      points: ['Projects, tasks and team comments in one place', 'Push notifications, camera and QR scanning', 'Built with Ionic, Capacitor and Supabase'],
+      tag: 'Own product · Jira-style tracker for small teams · web + Android',
+      line: 'Simple, budget-friendly project tracking for small teams — and the help desk behind every Spread Apps app.',
+      points: ['Tickets flow Open → In Progress → In Review → Done, with files and a full timeline', 'Users report problems from inside Khata, AI-Lab and more — no extra sign-up', 'Push notifications, QR invites, works on web and Android'],
       shot: 'circles/1.jpg',
       url: 'https://circles.spreadapps.in/?utm_source=spreadapps.in',
       cta: 'Open Circles',
@@ -223,10 +223,13 @@ export class AppsShowcase {
       color: '#6366F1',
     },
     {
-      name: 'AI Data Assistant',
-      tag: 'Client project · AI · private, no public demo',
-      line: 'Ask a business database questions in plain English — even casual Hinglish — and get the answer with an explanation.',
-      points: ['Google Gemini turns a question into one safe SQL query', 'Reads the real schema, so it never invents tables', 'Queries are shown first and run only when you choose'],
+      name: 'DB Spread Bot',
+      logo: 'brand/dbbot-logo.svg',
+      tag: 'Live · AI assistant for Supabase databases',
+      line: 'Ask your database questions in plain English — even casual Hinglish — and get the answer with an explanation.',
+      points: ['Connect a Supabase project in one click, pick any schema', 'Google Gemini turns a question into one safe SQL query — shown first, run when you choose', 'Explains tables, functions, triggers and security rules in plain words'],
+      url: 'https://dbbot.spreadapps.in/?utm_source=spreadapps.in',
+      cta: 'Open DB Spread Bot',
       color: '#0EA5E9',
     },
     {
@@ -247,6 +250,8 @@ export class AppsShowcase {
     'Spread Studio': 'Shorts + screenshots',
     'Spread Apps Khata': 'Shop khata book',
     'Spread Apps AI-Lab': 'Lab software',
+    Circles: 'Team tracker + help desk',
+    'DB Spread Bot': 'Ask your database',
   };
   protected readonly dock = this.apps
     .filter((a) => a.logo && a.url && !a.noDock)

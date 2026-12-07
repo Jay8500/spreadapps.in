@@ -20,7 +20,7 @@ export class Ecosystem {
   private readonly all: EcoChild[] = [
     {
       name: 'Circles',
-      status: 'Own product',
+      status: 'Tracker + help desk',
       barStyle: 'linear-gradient(90deg,#7C6FF5,#F0A8DC,#F2896B,#22B8A0)',
     },
     // Hidden while employed elsewhere — set hidden: false to show it again
@@ -33,6 +33,7 @@ export class Ecosystem {
     { name: 'Pulse', status: 'Live on npm', barStyle: 'linear-gradient(90deg,#0D9488,#14B8A6,#F43F5E)' },
     { name: 'Pay Guard', status: 'Live on npm', barStyle: 'linear-gradient(90deg,#0D9488,#14B8A6,#0F172A)' },
     { name: 'Studio', status: 'Free web app', barStyle: 'linear-gradient(90deg,#0D9488,#2DD4BF,#F43F5E)' },
+    { name: 'DB Spread Bot', status: 'AI for databases', barStyle: 'linear-gradient(90deg,#0EA5E9,#6366F1,#14B8A6)' },
   ];
 
   protected readonly children = this.all.filter((c) => !c.hidden);

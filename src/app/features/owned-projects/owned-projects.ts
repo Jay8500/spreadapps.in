@@ -29,7 +29,7 @@ export class OwnedProjects {
     {
       name: 'Circles',
       status: 'Web app live · Android test app',
-      description: 'Project management app for small teams — every project, one circle.',
+      description: 'Jira-style tracker for small teams, and the help desk where every Spread Apps app sends its user requests.',
       path: 'circles.spreadapps.in',
       codeUrl: 'https://github.com/Jay8500/circles',
       barStyle: 'linear-gradient(90deg,#7C6FF5,#F0A8DC,#F2896B,#22B8A0)',
