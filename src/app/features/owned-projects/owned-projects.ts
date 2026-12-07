@@ -26,7 +26,7 @@ export class OwnedProjects {
   private readonly all: Project[] = [
     {
       name: 'Circles',
-      status: 'Live · own product',
+      status: 'Android app · in private testing',
       description: 'Project management mobile app — every project, one circle.',
       path: 'circles.spreadapps.in',
       codeUrl: 'https://github.com/Jay8500/circles',

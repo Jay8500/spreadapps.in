@@ -129,7 +129,7 @@ export class AppsShowcase {
       name: 'Circles',
       logo: 'brand/circles-logo.svg',
       noDock: true, // paused (Supabase) — add to the quick row again when it is back
-      tag: 'Own product · mobile app',
+      tag: 'Own product · Android app · in private testing',
       line: 'Project management for freelancers and small teams — every project, one circle.',
       points: ['Projects, tasks and team comments in one place', 'Push notifications, camera and QR scanning', 'Built with Ionic, Capacitor and Supabase'],
       shot: 'circles/1.jpg',
