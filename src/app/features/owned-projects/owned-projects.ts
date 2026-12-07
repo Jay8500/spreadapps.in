@@ -62,6 +62,16 @@ export class OwnedProjects {
       screenshotCount: 5,
     },
     {
+      name: 'Spread Apps Khata',
+      status: 'Live · khata book for small shops',
+      description:
+        'Digital khata for small shops — customer credit, stock with low-stock reminders, vendor purchases read from a bill photo by AI, and an online store page for orders. Phone login, installable PWA.',
+      path: 'khata.spreadapps.in',
+      codeUrl: 'https://github.com/Jay8500/khatabook',
+      barStyle: 'linear-gradient(90deg,#0D9488,#14B8A6,#F43F5E)',
+      extra: { label: 'Get login code', href: 'https://wa.me/918500913198?text=Hi%2C%20I%20would%20like%20to%20try%20Spread%20Apps%20Khata.%20Please%20send%20my%20login%20code.' },
+    },
+    {
       name: 'Spread Apps Tools',
       status: 'Live · free tools for India',
       description:

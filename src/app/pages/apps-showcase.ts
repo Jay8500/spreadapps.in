@@ -201,6 +201,17 @@ export class AppsShowcase {
       color: '#2DD4BF',
     },
     {
+      name: 'Spread Apps Khata',
+      logo: 'brand/khata-logo.svg',
+      tag: 'Live · digital khata book for small shops',
+      line: 'Run a small shop from your phone: customer credit, stock, vendor purchases and online orders in one simple app.',
+      points: ['Your own store page where customers place orders', 'Low-stock reminders every morning', 'Snap a vendor bill and AI fills in the purchase'],
+      url: 'https://khata.spreadapps.in/?utm_source=spreadapps.in',
+      cta: 'Open Khata',
+      extra: { label: 'Get your login code on WhatsApp', href: 'https://wa.me/918500913198?text=Hi%2C%20I%20would%20like%20to%20try%20Spread%20Apps%20Khata.%20Please%20send%20my%20login%20code.' },
+      color: '#0D9488',
+    },
+    {
       name: 'Spread Apps AI-Lab',
       logo: 'brand/ailab-logo.png',
       tag: 'Live · software for diagnostic labs',
@@ -235,6 +246,7 @@ export class AppsShowcase {
     'Spread Pulse': 'Node.js speed check',
     'Pay Guard': 'Payment webhook check',
     'Spread Studio': 'Shorts + screenshots',
+    'Spread Apps Khata': 'Shop khata book',
     'Spread Apps AI-Lab': 'Lab software',
   };
   protected readonly dock = this.apps
