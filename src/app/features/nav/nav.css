@@ -1,11 +1,30 @@
-:host { display: block; }
-nav { position: sticky; top: 0; z-index: 30; background: rgba(255,255,255,.85); backdrop-filter: blur(10px); border-bottom: 1px solid transparent; transition: border-color .3s, padding .3s; padding: 18px 0; }
-nav.scrolled { border-color: #E7EDEC; }
+:host { display: block; position: sticky; top: 0; z-index: 30; }
+nav { position: relative; border-bottom: 1px solid #E7EDEC; padding: 18px 0; }
+/* blur sits on a pseudo-element: backdrop-filter on nav itself would trap the fixed mobile menu inside the bar */
+nav::before { content: ""; position: absolute; inset: 0; z-index: -1; background: rgba(255,255,255,.85); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
 .container { max-width: 1080px; margin: 0 auto; padding: 0 var(--container-px); }
-.row { display: flex; align-items: center; justify-content: space-between; }
-.brand { display: flex; align-items: center; gap: 9px; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 15px; }
-.links { display: flex; gap: 26px; font-size: 13.5px; color: #64748B; }
+.row { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.brand { display: flex; align-items: center; gap: 9px; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 15px; color: #0B1120; text-decoration: none; }
+.links { display: flex; gap: 22px; font-size: 13.5px; color: #64748B; }
 .links a { color: #64748B; text-decoration: none; transition: color .2s; }
 .links a:hover { color: #0B1120; }
 .cta { background: #0D9488; color: #fff; font-size: 13px; font-weight: 600; padding: 9px 18px; border-radius: 99px; border: none; cursor: pointer; }
-@media (max-width: 760px) { .links, .cta { display: none; } }
+.menu-top, .menu-cta, .toggle { display: none; }
+.menu-btn { width: 38px; height: 38px; border-radius: 50%; border: 1px solid #E7EDEC; background: #fff; cursor: pointer; align-items: center; justify-content: center; color: #0B1120; }
+.menu-btn svg { width: 18px; height: 18px; }
+
+@media (max-width: 860px) {
+  nav { padding: 14px 0; }
+  #ctaDesktop { display: none; }
+  .toggle { display: flex; }
+  .links {
+    position: fixed; inset: 0; z-index: 50; background: #fff; flex-direction: column; gap: 0;
+    padding: 20px 24px; overflow-y: auto;
+    transform: translateY(-100%); visibility: hidden; transition: transform .35s cubic-bezier(.22,.61,.36,1), visibility 0s .35s;
+  }
+  .links.open { transform: translateY(0); visibility: visible; transition: transform .35s cubic-bezier(.22,.61,.36,1); }
+  .menu-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; font-weight: 600; color: #64748B; }
+  .menu-top .menu-btn { display: flex; }
+  .links a { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 30px; font-weight: 600; color: #0B1120; padding: 12px 0; border-bottom: 1px solid #E7EDEC; }
+  .menu-cta { display: block; margin-top: 24px; padding: 16px; font-size: 15px; background: #0B1120; }
+}

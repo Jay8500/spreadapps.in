@@ -11,6 +11,8 @@ export function setSeo(o: { title: string; description: string; path: string; js
   meta.updateTag({ name: 'description', content: o.description });
   meta.updateTag({ property: 'og:title', content: o.title });
   meta.updateTag({ property: 'og:description', content: o.description });
+  meta.updateTag({ name: 'twitter:title', content: o.title });
+  meta.updateTag({ name: 'twitter:description', content: o.description });
   meta.updateTag({ property: 'og:url', content: url });
   let link = doc.head.querySelector<HTMLLinkElement>('link[rel=canonical]');
   if (!link) {

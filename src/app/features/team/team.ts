@@ -23,6 +23,6 @@ export class Team {
       role: 'Independent Developer · solo',
       photo: 'profile-photo.jpg',
     },
-    { initials: '+', name: 'Open roles', role: 'Future collaborators', open: true },
+    { initials: '', name: 'Open roles', role: 'Future collaborators', open: true },
   ];
 }

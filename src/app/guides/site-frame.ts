@@ -25,7 +25,7 @@ import { RouterLink } from '@angular/router';
       <div>
         <p class="author-k">About the author</p>
         <h2 id="author-h">Lakkoju Jaya Krishna</h2>
-        <p>Full stack engineer from Hyderabad with 7 years of building Angular, Node.js and PostgreSQL products — including a hospital quality platform used for NABH accreditation. Under <b>Spread Apps™</b> he builds free, private tools for everyday India and writes these guides from the questions people ask while using them.</p>
+        <p>Full stack engineer from Secunderabad, Telangana with 7 years of building Angular, Node.js and PostgreSQL products — including a hospital quality platform used for NABH accreditation. Under <b>Spread Apps™</b> he builds free, private tools for everyday India and writes these guides from the questions people ask while using them.</p>
         <ul class="author-built">
           <li>🛠️ <a href="https://tools.spreadapps.in/?utm_source=spreadapps.in" target="_blank" rel="noopener">Spread Apps Tools</a> — 75+ free tools, offline PWA with notifications</li>
           <li>♟️ Chess, Tic-Tac-Toe and Rock Paper Scissors with real-time online play</li>
@@ -40,7 +40,7 @@ import { RouterLink } from '@angular/router';
     </aside>
     <footer class="sf-foot">
       <div class="sf-in">
-        <span>© {{ year }} Spread Apps™ · Lakkoju Jaya Krishna · Hyderabad, India</span>
+        <span>© {{ year }} Spread Apps™ · Lakkoju Jaya Krishna · Secunderabad, Telangana</span>
         <nav aria-label="Footer">
           <a routerLink="/guides">Guides</a>
           <a routerLink="/privacy">Privacy</a>

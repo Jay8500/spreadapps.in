@@ -1,7 +1,6 @@
 import { Component } from '@angular/core';
 import { setSeo } from '../guides/seo';
 import { Nav } from '../features/nav/nav';
-import { MobileNav } from '../features/mobile-nav/mobile-nav';
 import { Hero } from '../features/hero/hero';
 import { Manifesto } from '../features/manifesto/manifesto';
 import { Skills } from '../features/skills/skills';
@@ -19,7 +18,7 @@ import { AppsShowcase } from './apps-showcase';
 /** spreadapps.in home: the portfolio, plus the free guides and tools. */
 @Component({
   selector: 'app-home',
-  imports: [Nav, MobileNav, Hero, Manifesto, Skills, Experience, OwnedProjects, FreelanceWork, Ecosystem, Services, Team, Quote, Footer, GuidesStrip, AppsShowcase],
+  imports: [Nav, Hero, Manifesto, Skills, Experience, OwnedProjects, FreelanceWork, Ecosystem, Services, Team, Quote, Footer, GuidesStrip, AppsShowcase],
   templateUrl: './home.html',
   styleUrl: './home.css',
 })

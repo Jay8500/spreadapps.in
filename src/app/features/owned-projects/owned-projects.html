@@ -27,6 +27,7 @@
         <div class="links">
           <span class="path">{{ p.path }}</span>
           <a class="code" [href]="p.codeUrl" target="_blank" rel="noopener">{{ p.linkLabel ?? 'Code' }}</a>
+          @if (p.extra) { <a class="code demo" [href]="p.extra.href" target="_blank" rel="noopener">{{ p.extra.label }} ↗</a> }
         </div>
       </div>
     }

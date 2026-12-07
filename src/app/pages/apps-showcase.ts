@@ -13,6 +13,8 @@ interface App {
   logo?: string;
   /** Leave out of the quick row (e.g. paused apps). */
   noDock?: boolean;
+  /** Second button, e.g. Book a demo on WhatsApp */
+  extra?: { label: string; href: string };
 }
 
 /**
@@ -24,7 +26,7 @@ interface App {
   template: `
     <section id="apps" class="as">
       <div class="as-in">
-        <p class="as-kick">Spread Apps™ · made in Hyderabad</p>
+        <p class="as-kick">Spread Apps™ · made in Secunderabad, Telangana</p>
         <h1>Useful apps for everyday India — free, fast and private.</h1>
         <p class="as-lead">We build web and mobile apps that solve small daily problems well: exam photos, PDFs, prices, money maths, games to play with friends, and tools for developers. Everything runs in your browser where possible, so your files never leave your phone.</p>
         <nav class="as-dock" aria-label="Open a Spread Apps product">
@@ -48,7 +50,10 @@ interface App {
                 <h2>@if (a.logo) { <img class="as-logo" [src]="a.logo" alt="" width="28" height="28" /> }{{ a.name }}</h2>
                 <p>{{ a.line }}</p>
                 <ul>@for (p of a.points; track $index) { <li>{{ p }}</li> }</ul>
-                @if (a.url) { <a class="as-cta" [href]="a.url" target="_blank" rel="noopener">{{ a.cta ?? 'Open' }} ↗</a> }
+                <div class="as-btns">
+                  @if (a.url) { <a class="as-cta" [href]="a.url" target="_blank" rel="noopener">{{ a.cta ?? 'Open' }} ↗</a> }
+                  @if (a.extra) { <a class="as-cta as-cta2" [href]="a.extra.href" target="_blank" rel="noopener">{{ a.extra.label }}</a> }
+                </div>
               </div>
             </article>
           }
@@ -88,6 +93,8 @@ interface App {
     .as-body ul { margin: 8px 0 10px; padding-left: 18px; font-size: 14px; color: #475569; }
     .as-body li { margin-bottom: 3px; }
     .as-cta { display: inline-block; padding: 8px 14px; border-radius: 10px; background: var(--c); color: #fff; font-weight: 700; font-size: 14px; text-decoration: none; }
+    .as-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+    .as-cta2 { background: #fff; color: var(--c); border: 1.5px solid var(--c); }
     .as-more { margin-top: 18px; font-size: 14px; color: #64748B; }
     .as-more a { color: #0D9488; font-weight: 600; }
   `,
@@ -135,6 +142,7 @@ export class AppsShowcase {
       shot: 'circles/1.jpg',
       url: 'https://circles.spreadapps.in/?utm_source=spreadapps.in',
       cta: 'See Circles',
+      extra: { label: 'Request access', href: 'https://wa.me/918500913198?text=Hi%2C%20I%20would%20like%20early%20access%20to%20the%20Circles%20app.' },
       color: '#7C6FF5',
     },
     {
@@ -193,12 +201,16 @@ export class AppsShowcase {
       color: '#2DD4BF',
     },
     {
-      name: 'OTT Money Saver',
-      tag: 'Client project · Android app',
-      line: 'An Android marketplace built for a client: people share OTT subscription seats — buyers pick an app and plan, pay from an in-app wallet, chat with the seller and get reminders before access expires; an admin approves payments and withdrawals.',
-      points: ['Ionic + Angular + Capacitor Android app, Supabase backend', 'Wallet with admin-approved top-ups and withdrawals, seller chat, expiry reminders'],
-      shot: 'ott-money-saver/1.jpg',
-      color: '#F59E0B',
+      name: 'Spread Apps AI-Lab',
+      logo: 'brand/ailab-logo.png',
+      tag: 'Live · software for diagnostic labs',
+      line: 'Run a diagnostic lab from one screen: patient tokens in seconds, live sample tracking, result entry with ranges and PDF reports sent on WhatsApp.',
+      points: ['Every lab gets its own branded website on its own sub-domain', 'Roles for owner, reception, technician and pathologist', 'Gemini explains lab reports in plain language'],
+      shot: 'ai-lab/1.jpg',
+      url: 'https://ailab.spreadapps.in/?utm_source=spreadapps.in',
+      cta: 'See AI-Lab',
+      extra: { label: 'Book a demo on WhatsApp', href: 'https://wa.me/918500913198?text=Hi%2C%20I%20would%20like%20a%20demo%20of%20Spread%20Apps%20AI-Lab%20for%20my%20lab.' },
+      color: '#6366F1',
     },
     {
       name: 'AI Data Assistant',
@@ -223,6 +235,7 @@ export class AppsShowcase {
     'Spread Pulse': 'Node.js speed check',
     'Pay Guard': 'Payment webhook check',
     'Spread Studio': 'Shorts + screenshots',
+    'Spread Apps AI-Lab': 'Lab software',
   };
   protected readonly dock = this.apps
     .filter((a) => a.logo && a.url && !a.noDock)

@@ -11,6 +11,8 @@ interface Project {
   barStyle: string;
   screenshotFolder?: string;
   screenshotCount?: number;
+  /** Extra button, e.g. Book a demo on WhatsApp */
+  extra?: { label: string; href: string };
   /** Not shown on the site (kept for later) */
   hidden?: boolean;
 }
@@ -31,6 +33,7 @@ export class OwnedProjects {
       path: 'circles.spreadapps.in',
       codeUrl: 'https://github.com/Jay8500/circles',
       barStyle: 'linear-gradient(90deg,#7C6FF5,#F0A8DC,#F2896B,#22B8A0)',
+      extra: { label: 'Request access', href: 'https://wa.me/918500913198?text=Hi%2C%20I%20would%20like%20early%20access%20to%20the%20Circles%20app.' },
       screenshotFolder: 'circles',
       screenshotCount: 9,
     },
@@ -54,6 +57,7 @@ export class OwnedProjects {
       path: 'ailab.spreadapps.in',
       codeUrl: 'https://github.com/Jay8500/ai-lab',
       barStyle: 'linear-gradient(90deg,#6366F1,#8B5CF6,#10B981)',
+      extra: { label: 'Book a demo', href: 'https://wa.me/918500913198?text=Hi%2C%20I%20would%20like%20a%20demo%20of%20Spread%20Apps%20AI-Lab%20for%20my%20lab.' },
       screenshotFolder: 'ai-lab',
       screenshotCount: 5,
     },

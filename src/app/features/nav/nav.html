@@ -1,21 +1,28 @@
 <nav id="nav">
   <div class="container row">
-    <div class="brand">
-      <svg width="24" height="24" viewBox="0 0 200 200">
+    <a class="brand" href="#apps" aria-label="Spread Apps home">
+      <svg width="24" height="24" viewBox="0 0 200 200" aria-hidden="true">
         <circle cx="70" cy="140" r="16" fill="#5EEAD4" />
         <circle cx="102" cy="106" r="21" fill="#2DD4BF" />
         <circle cx="140" cy="66" r="28" fill="#0D9488" />
       </svg>
       Spread Apps
-    </div>
-    <div class="links">
-      <a href="#apps">Apps</a>
-      <a href="#portfolio">About me</a>
-      <a href="#skills">Skills</a>
-      <a href="#services">Services</a>
-      <a href="/guides">Guides</a>
-      <a href="#contact">Contact</a>
+    </a>
+    <div class="links" id="site-links" [class.open]="isOpen">
+      <div class="menu-top">
+        <span>Menu</span>
+        <button class="menu-btn" type="button" (click)="close()" aria-label="Close menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18" /></svg>
+        </button>
+      </div>
+      @for (l of links; track l.href) {
+        <a [href]="l.href" (click)="close()">{{ l.label }}</a>
+      }
+      <button class="cta menu-cta" type="button" (click)="close(); contact.open()">Get in touch</button>
     </div>
     <button class="cta" id="ctaDesktop" type="button" (click)="contact.open()">Get in touch</button>
+    <button class="menu-btn toggle" type="button" (click)="open()" aria-label="Open menu" aria-controls="site-links" [attr.aria-expanded]="isOpen">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+    </button>
   </div>
 </nav>

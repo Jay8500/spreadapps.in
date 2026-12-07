@@ -179,3 +179,8 @@ section.container { padding-top: var(--section-py); padding-bottom: var(--sectio
   }
   .proj-thumb { height: 150px; }
 }
+
+.proj-card a.code.demo { margin-left: 12px; padding: 4px 10px; border-radius: 99px; background: #0D9488; color: #fff; }
+.proj-card .links { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin-top: 10px; }
+.proj-card .links a.code { margin-top: 0; }
+.proj-card a.code.demo { margin-left: 0; }

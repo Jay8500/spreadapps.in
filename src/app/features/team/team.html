@@ -3,7 +3,7 @@
     <div class="team-cell">
       @if (m.photo) {
         <img class="avatar-photo" [src]="m.photo" alt="{{ m.name }}" />
-      } @else {
+      } @else if (m.initials) {
         <div class="avatar" [class.open]="m.open">{{ m.initials }}</div>
       }
       <div>
